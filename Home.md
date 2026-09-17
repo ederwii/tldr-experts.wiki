@@ -24,32 +24,42 @@ Three metrics we track on every run, on the way to that:
 3. **Defects caught by the independent reviewer before merge, vs. found after** — as of
    2026-09-16, 2 of 4 branches came back from review with a real fix needed before merge.
 
-## Where we are (2026-09-16)
+## Where we are (2026-09-17)
 
 Two unattended runs have shipped a feature all the way from a seed to a merged pull request,
 with no code written by hand in between:
 
 - A 2-story run on 2026-09-15: **$22.91, 53 minutes.**
 - A 5-story run on 2026-09-16: **$40.61, 6h55m, 9 operator interventions** — every one traced
-  to a framework defect, now filed as an issue, none a design flaw in the approach.
+  to a framework defect, none a design flaw in the approach.
 
 Ten efficiency adjustments released this week cut pre-build spend from **$12.77 to $3.44
 (−73%)**.
 
-The current unreleased work is **reliability of unattended runs**. Tracking issues:
-[#359](https://github.com/ederwii/tldr-experts/issues/359) (shipped),
-[#360](https://github.com/ederwii/tldr-experts/issues/360) (shipped),
-[#361](https://github.com/ederwii/tldr-experts/issues/361) (shipped),
-[#363](https://github.com/ederwii/tldr-experts/issues/363),
+**0.32.0 (2026-09-16)** shipped the seven fixes those nine interventions pointed at:
+[#359](https://github.com/ederwii/tldr-experts/issues/359),
+[#360](https://github.com/ederwii/tldr-experts/issues/360),
+[#361](https://github.com/ederwii/tldr-experts/issues/361),
 [#364](https://github.com/ederwii/tldr-experts/issues/364),
 [#365](https://github.com/ederwii/tldr-experts/issues/365),
 [#366](https://github.com/ederwii/tldr-experts/issues/366),
-[#367](https://github.com/ederwii/tldr-experts/issues/367).
+[#367](https://github.com/ederwii/tldr-experts/issues/367), with
+[#363](https://github.com/ederwii/tldr-experts/issues/363) shipped in two parts.
 
-Next: a clean autonomous re-run measured against the three metrics above, then a write-up with
+**0.33.0 (2026-09-17)** shipped the six follow-ups that cycle surfaced — the remainder of #363
+as [#371](https://github.com/ederwii/tldr-experts/issues/371), and
+[#368](https://github.com/ederwii/tldr-experts/issues/368),
+[#369](https://github.com/ederwii/tldr-experts/issues/369),
+[#370](https://github.com/ederwii/tldr-experts/issues/370),
+[#372](https://github.com/ederwii/tldr-experts/issues/372),
+[#373](https://github.com/ederwii/tldr-experts/issues/373). Every branch in both releases was
+read by an independent reviewer before it merged; across the 13 branches, review sent 6 back
+with a real defect that would otherwise have reached `main`.
+
+Next: a clean autonomous run measured against the three metrics above, then a write-up with
 the real numbers.
 
 ## What we are doing now
 
-Shipping the reliability fixes above in reviewed merge waves, then running the clean
-autonomous re-run.
+Choosing the issue for the clean autonomous run, and predicting its cost and time before it
+starts so the prediction can be audited after.
