@@ -19,10 +19,21 @@ intervention, with cost and time predicted before the run and audited after it.*
 
 Three metrics we track on every run, on the way to that:
 
-1. **Human interventions per run** — latest measured run: 9. Target: 0.
-2. **Predicted vs. actual cost and time** — not predicted yet. Target: within ±30%.
-3. **Defects caught by the independent reviewer before merge, vs. found after** — as of
-   2026-09-16, 2 of 4 branches came back from review with a real fix needed before merge.
+1. **Human interventions per run** — latest measured run: **0**, on
+   [#332](https://github.com/ederwii/tldr-experts/issues/332)'s own run
+   ([PR #374](https://github.com/ederwii/tldr-experts/pull/374)), by the gate mechanism (4
+   `gate.requested` events, 4 matching `gate.approved`, 0 `gate.parked`). Target: 0. This is
+   one data point, not yet a trend — the two larger runs before it (2026-09-15, 2026-09-16)
+   still measured 0 and 9 respectively.
+2. **Predicted vs. actual cost and time** — first prediction made and audited on that same run:
+   predicted $8.30 / 45 min, actual **$3.57 (43.0% of predicted) / 11m46s (26.1% of
+   predicted)**. Target: within ±30%; this run landed outside that band by overestimating, not
+   underestimating — see [Release 0.34.0](Release-0.34.0) for the full figures, cited from the
+   [#332 close comment](https://github.com/ederwii/tldr-experts/issues/332).
+3. **Defects caught by the independent reviewer before merge, vs. found after** — 0.34.0 cycle
+   (as reported by the driver session): **7 defects caught before merge, 0 found after**, across
+   5 of the cycle's 9 branches. The `ci` reds seen on some of those merges were the still-open
+   #237 interrupted-merge flake (AGENTS.md §4), not defects introduced by the merges themselves.
 
 ## Where we are (2026-09-17)
 
@@ -56,10 +67,37 @@ as [#371](https://github.com/ederwii/tldr-experts/issues/371), and
 read by an independent reviewer before it merged; across the 13 branches, review sent 6 back
 with a real defect that would otherwise have reached `main`.
 
-Next: a clean autonomous run measured against the three metrics above, then a write-up with
-the real numbers.
+**0.34.0** carries four merge waves' worth of follow-up: run auto self-heals a parked gate and
+a budget-starved Build stage instead of stopping cold
+([#342](https://github.com/ederwii/tldr-experts/issues/342),
+[#354](https://github.com/ederwii/tldr-experts/issues/354)); gates can no longer sign evidence
+that predates the attempt, or sign over a rejected attempt's stale note
+([#144](https://github.com/ederwii/tldr-experts/issues/144),
+[#199](https://github.com/ederwii/tldr-experts/issues/199),
+[#228](https://github.com/ederwii/tldr-experts/issues/228)); an interrupted or orphaned turn
+banks its cost as absent, never a measured zero
+([#355](https://github.com/ederwii/tldr-experts/issues/355),
+[#337](https://github.com/ederwii/tldr-experts/issues/337) in part), and the budget readers
+price a stage the same way the brake does
+([#333](https://github.com/ederwii/tldr-experts/issues/333)); the boundary gate diffs the
+branch Build actually recorded, not an unused label
+([#225](https://github.com/ederwii/tldr-experts/issues/225),
+[#189](https://github.com/ederwii/tldr-experts/issues/189)); a `dod` block can no longer run a
+mutating generator against the base tree
+([#362](https://github.com/ederwii/tldr-experts/issues/362)); `merge-wave.sh` gets two new
+guards, a real `--status` failure signal and a dated-CHANGELOG content diff
+([#332](https://github.com/ederwii/tldr-experts/issues/332),
+[#336](https://github.com/ederwii/tldr-experts/issues/336)); the test harness refuses a
+`$TMPDIR` inside a git work tree ([#335](https://github.com/ederwii/tldr-experts/issues/335));
+and `round2` plus the exit-code table are each down to one definition
+([#174](https://github.com/ederwii/tldr-experts/issues/174)). Full write-up, the first
+self-hosted-run milestone and the per-branch review tally: [Release 0.34.0](Release-0.34.0).
+**Unreleased until the tag lands** — nine branches merged, the 0.34.0 tag itself has not been
+cut as of this page.
+
+Next: cut the 0.34.0 release, then choose the next issue for a clean autonomous run to keep
+building the predicted-vs-actual trend beyond this first data point.
 
 ## What we are doing now
 
-Choosing the issue for the clean autonomous run, and predicting its cost and time before it
-starts so the prediction can be audited after.
+Releasing 0.34.0, then choosing the next issue for another measured autonomous run.
