@@ -92,11 +92,9 @@ guards, a real `--status` failure signal and a dated-CHANGELOG content diff
 and `round2` plus the exit-code table are each down to one definition
 ([#174](https://github.com/ederwii/tldr-experts/issues/174)). Full write-up, the first
 self-hosted-run milestone and the per-branch review tally: [Release 0.34.0](Release-0.34.0).
-**Unreleased until the tag lands** — nine branches merged, the 0.34.0 tag itself has not been
-cut as of this page.
+**Released 2026-09-17 as v0.34.0** — release commit `ee36e4e`, tag pushed at 13:33Z; npm publish runs from the tag (see [Release-0.34.0](Release-0.34.0)).
 
-Next: cut the 0.34.0 release, then choose the next issue for a clean autonomous run to keep
-building the predicted-vs-actual trend beyond this first data point.
+Next: wave 5 — the nine backlog issues the owner decided on 2026-09-17 (#227 #344 #181 #245 #269 #338 #204 #238 #191), then the next clean autonomous run to extend the predicted-vs-actual trend beyond its first data point.
 
 ## What we are doing now
 
