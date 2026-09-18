@@ -94,8 +94,11 @@ and `round2` plus the exit-code table are each down to one definition
 self-hosted-run milestone and the per-branch review tally: [Release 0.34.0](Release-0.34.0).
 **Released 2026-09-17 as v0.34.0** — release commit `ee36e4e`, tag pushed at 13:33Z; npm publish runs from the tag (see [Release-0.34.0](Release-0.34.0)).
 
-Next: wave 5 — the nine backlog issues the owner decided on 2026-09-17 (#227 #344 #181 #245 #269 #338 #204 #238 #191), then the next clean autonomous run to extend the predicted-vs-actual trend beyond its first data point.
+**0.35.0** is wave 5 itself, released the same day: gate approvals close the fix-list findings they name, facts keep an alias across an id change, and no tracked file names a private workspace any more — nine issues, 12 defects caught before `main`, 0 after, one branch held for four review rounds. Full tally: [Release 0.35.0](Release-0.35.0).
+**Released 2026-09-18 as v0.35.0** — release commit `45aa25c`, tag pushed at 00:02Z; npm `latest` = 0.35.0 (see [Release-0.35.0](Release-0.35.0)).
+
+Next: the leaf commands the consumer-side driver asked for (#385 #386 #387 #388), #238 if the owner wants it, and the next clean autonomous run to extend the predicted-vs-actual trend beyond its first data point.
 
 ## What we are doing now
 
-Releasing 0.34.0, then choosing the next issue for another measured autonomous run.
+0.35.0 is out. Choosing the next issue for another measured autonomous run.
