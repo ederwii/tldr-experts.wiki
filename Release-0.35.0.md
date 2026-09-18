@@ -5,7 +5,7 @@ independent reviewer before it reached `main`. The headline this time is not a f
 number: **12 defects caught before merge, 0 found after**, across 7 of the 9 branches — and one
 of those branches needed four review rounds before it was allowed in.
 
-Release commit `45aa25c`, tag `v0.35.0` pushed 2026-09-17 at 00:02Z (UTC 2026-09-18); npm
+Release commit `45aa25c`, tag `v0.35.0` pushed 2026-09-18 at 00:02Z; npm
 `latest` = 0.35.0 (registry measured 00:18Z); publish run 35289429261 (15/15 steps), ci
 35289427168 (13 + 1 skipped), docs 35289427192 (14/14).
 
