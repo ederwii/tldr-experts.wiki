@@ -97,8 +97,11 @@ self-hosted-run milestone and the per-branch review tally: [Release 0.34.0](Rele
 **0.35.0** is wave 5 itself, released the same day: gate approvals close the fix-list findings they name, facts keep an alias across an id change, and no tracked file names a private workspace any more — nine issues, 12 defects caught before `main`, 0 after, one branch held for four review rounds. Full tally: [Release 0.35.0](Release-0.35.0).
 **Released 2026-09-18 as v0.35.0** — release commit `45aa25c`, tag pushed at 00:02Z; npm `latest` = 0.35.0 (see [Release-0.35.0](Release-0.35.0)).
 
+**0.36.0** is wave six, the P1 cost and autonomy backlog, released the same evening: facts.yml stops riding whole into every prompt (a one-line index, a named Build ceiling, dedupe), a headless turn whose exit code disagrees with its own success settles instead of relaunching, and three more savings land before a paid turn is spent. 5 defects caught before `main`, 0 after: [Release 0.36.0](Release-0.36.0).
+**Released 2026-09-18 as v0.36.0** — release commit `aa09da2`, tag pushed at 17:52Z; npm `latest` = 0.36.0 (see [Release-0.36.0](Release-0.36.0)).
+
 Next: the leaf commands the consumer-side driver asked for (#385 #386 #387 #388), #238 if the owner wants it, and the next clean autonomous run to extend the predicted-vs-actual trend beyond its first data point.
 
 ## What we are doing now
 
-0.35.0 is out. Choosing the next issue for another measured autonomous run.
+0.36.0 is out. Waiting for the owner to pick the repo and seed of the next measured autonomous run; #341 and #337 wait for that run's captures.
